@@ -1,0 +1,17 @@
+# List of secrets to create
+secrets:
+  - name: example-secret-1
+    type: Opaque
+    keys:
+      username:
+        type: alpha
+        length: 8
+      password:
+        type: alphaNum
+        length: 16
+  - name: example-secret-2
+    type: Opaque
+    keys:
+      api-token:
+        type: alphaNum
+        length: 32

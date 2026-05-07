@@ -1,0 +1,6 @@
+apiVersion: v2
+name: secrets-chart
+version: 0.1.0
+description: A Helm chart to create arbitrary Kubernetes secrets from a list of names and keys
+type: application
+appVersion: "1.0.0"
